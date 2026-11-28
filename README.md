@@ -41,8 +41,8 @@ Building multi-agent AI systems, local LLM inference workflows, and production-g
 | :--- | :--- | :--- |
 | [**kidney-disease-classification**](https://github.com/paisatvik/kidney-disease-classification) | Deep learning classification pipeline for medical imaging | `Python` `Jupyter Notebook` |
 | [**Tweet-sentiment-analysis**](https://github.com/paisatvik/Tweet-sentiment-analysis) | Interactive tweet sentiment analysis web app | `Python` `spaCy` `Streamlit` |
-| [**Stock-market-analysis**](https://github.com/paisatvik/Stock-market-analysis) | Exploratory data analysis and modeling of stock market trends | `Python` `Jupyter Notebook` |
-| [**Attendance-recorder**](https://github.com/paisatvik/Attendance-recorder) | Automated attendance recording workflow | `Python` `Jupyter Notebook` |
+| [**Stock-market-analysis**](https://github.com/paisatvik/Stock-market-analysis) | Exploratory data analysis and modeling of stock market trends | `Python` `Jupyter Notebook` `Tensorflow`|
+| [**Attendance-recorder**](https://github.com/paisatvik/Attendance-recorder) | Automated attendance recording workflow | `Python` `Jupyter Notebook` `OpenCV`|
 
 ---
 
