@@ -29,7 +29,6 @@ Building multi-agent AI systems, local LLM inference workflows, and production-g
 | :--- | :--- | :--- |
 | [**Agentic_chatbot**](https://github.com/paisatvik/Agentic_chatbot) | ReAct agentic chat app powered by a local OpenAI-compatible inference server (`llama-server`) with live LLM & tool-call tracing | `Python` `FastAPI` `Angular` `llama-server` |
 | [**Credify**](https://github.com/paisatvik/Credify) | Multi-agent AI fact-checking engine verifying text, image, and video claims via web & X/Twitter scraping | `FastAPI` `pydantic-ai` `Gemini` `FastMCP` `React` |
-| [**Local-inference**](https://github.com/paisatvik/Local-inference) | Experiments and workflows for local LLM inference and fine-tuning | `Python` `LLMs` |
 
 #### 🧠 Deep Learning From Scratch
 | Project | What It Does | Stack |
